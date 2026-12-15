@@ -145,7 +145,6 @@ jobs:
           name: build-linux-x64-portable
           path: |
             out/*.zip
-            out/*.tar.gz
           if-no-files-found: warn
           compression-level: 0
 
